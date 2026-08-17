@@ -1,0 +1,44 @@
+/*
+ * Copilot For Linux — UI 精修样式(尽力而为,站点改版后选择器可能需要更新)
+ * 目标:更接近 Windows 版 Copilot 客户端的干净界面。
+ */
+
+/* 1) 屏蔽 Bing/Copilot 页面上的 Cookie 同意横幅 —— Windows 客户端中不存在 */
+#bnp_container,
+#bnp_id,
+.bnp_container,
+#bnp_ttc_div,
+#bnp_btn_accept,
+#bnp_btn_reject,
+#bnp_privacy_btn {
+  display: none !important;
+}
+
+/* 2) 隐藏“下载应用/切换到应用”类推广条 */
+#adb_partner,
+#wsb_banner,
+#wpPreviewBanner,
+[data-testid="app-promo"],
+.app-download-banner {
+  display: none !important;
+}
+
+/* 3) 细滚动条,贴近 Windows Copilot 的观感 */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(125, 125, 135, 0.5) transparent;
+}
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(125, 125, 135, 0.45);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(125, 125, 135, 0.7);
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}

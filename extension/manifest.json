@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Copilot For Linux — UI Polish",
+  "version": "1.0.0",
+  "description": "Restores a clean, Windows-like Copilot UI: hides cookie banners and app promos, refines scrollbars.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://copilot.microsoft.com/*",
+        "https://www.bing.com/*"
+      ],
+      "css": ["content.css"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[Desktop Entry]
+Type=Application
+Name=Copilot For Linux
+GenericName=AI Assistant
+GenericName[zh_CN]=AI 助手
+Comment=Microsoft Copilot (copilot.microsoft.com) in a standalone Chromium window
+Comment[zh_CN]=独立窗口中的 Microsoft Copilot，还原 Windows 版体验
+Exec=@BINDIR@/copilot-for-linux
+TryExec=@BINDIR@/copilot-for-linux
+Icon=copilot-for-linux
+Terminal=false
+Categories=Network;InstantMessaging;
+Keywords=copilot;microsoft;bing;ai;chat;assistant;微软;助手;
+StartupWMClass=Copilot
+StartupNotify=true
+Actions=sidebar;newwindow;
+
+[Desktop Action sidebar]
+Name=Open as sidebar
+Name[zh_CN]=侧边栏模式
+Exec=@BINDIR@/copilot-for-linux --sidebar
+
+[Desktop Action newwindow]
+Name=New window
+Name[zh_CN]=新窗口
+Exec=@BINDIR@/copilot-for-linux --new-window
